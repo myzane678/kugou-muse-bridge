@@ -19,6 +19,9 @@ dist/
 *.jks
 *.keystore
 
+# Local handoff notes (may describe private deployment details)
+memory.md
+
 # Local runtime cache and logs
 .krc-cache/
 *.log

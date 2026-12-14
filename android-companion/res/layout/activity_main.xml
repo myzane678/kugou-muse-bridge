@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="酷狗概念版 -> Muse 伴生桥接"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:paddingBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvPermStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="通知使用权：检查中..."
+            android:textSize="15sp"
+            android:paddingBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnAppInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="1. 打开应用详情（右上角 ⋮ -> 允许受限制设置）" />
+
+        <Button
+            android:id="@+id/btnGrantPerm"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="2. 去开启「通知使用权」"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:id="@+id/tvBridgeStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="云端桥接状态：未连接"
+            android:textSize="15sp"
+            android:paddingTop="16dp"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvSongStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="当前歌曲：未检测到播放"
+            android:textSize="15sp"
+            android:paddingBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="桥接服务器地址（默认直连云服务器）"
+            android:textSize="13sp" />
+
+        <EditText
+            android:id="@+id/etBridgeUrl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="textUri"
+            android:hint="https://mcp.example.com/kugou" />
+
+        <Button
+            android:id="@+id/btnSaveUrl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="保存并重连"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/btnRefresh"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="刷新状态"
+            android:layout_marginTop="8dp" />
+    </LinearLayout>
+</ScrollView>

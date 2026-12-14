@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Local secrets and machine-specific config
+.env
+.env.*
+!.env.example
+
+# Python virtualenv
+.venv*/
+__pycache__/
+*.pyc
+
+# Android build output, keystore and signed APKs
+android-companion/build/
+dist/
+*.apk
+*.idsig
+*.jks
+*.keystore
+
+# Local runtime cache and logs
+.krc-cache/
+*.log
+.DS_Store
+Thumbs.db
